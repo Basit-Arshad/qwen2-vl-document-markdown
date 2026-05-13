@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+qwen2-vl-nougat-lora/
+qwen2_vl_nougat_lora.zip
+*.log
